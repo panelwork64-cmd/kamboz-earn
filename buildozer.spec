@@ -1,4 +1,6 @@
 [app]
+android.build_tools = 35.0.0
+00
 title = Kamboz Earn
 package.name = kambozearn
 package.domain = com.kamboz
