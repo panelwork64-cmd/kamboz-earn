@@ -1,5 +1,5 @@
 [app]
-android.build_tools = 35.0.0
+android.build_tools_version = 35.0.0
 00
 title = Kamboz Earn
 package.name = kambozearn
